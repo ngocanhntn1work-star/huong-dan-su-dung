@@ -29,7 +29,6 @@
         .card h2 { color: #0284c7; margin-bottom: 15px; font-size: 1.35rem; display: flex; align-items: center; gap: 8px; }
         .card p { margin-bottom: 12px; font-size: 0.98rem; color: #475569; }
         
-        .note-box-cyan { background: #e0f2fe; border: 2px dashed #7dd3fc; padding: 18px; border-radius: 15px; margin: 15px 0; color: #0369a1; font-size: 0.95rem; }
         .note-box-green { background: #f0fdf4; border: 2px dashed #86efac; padding: 18px; border-radius: 15px; margin: 15px 0; color: #166534; font-size: 0.95rem; }
         .note-box-warning { background: #fef3c7; border: 2px dashed #f59e0b; padding: 18px; border-radius: 15px; margin: 15px 0; color: #92400e; font-size: 0.95rem; }
         
@@ -37,10 +36,9 @@
         .steps li { margin-bottom: 12px; font-size: 0.98rem; color: #475569; }
         .steps li b { color: #0284c7; }
 
-        .btn-action-container { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 15px; }
-        .btn-gmail { display: inline-block; background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 30px; font-weight: bold; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3); transition: 0.2s; font-size: 0.92rem; }
-        .btn-app { display: inline-block; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 30px; font-weight: bold; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3); transition: 0.2s; font-size: 0.92rem; }
-        .btn-gmail:hover, .btn-app:hover { transform: scale(1.03); }
+        /* Nút bấm có hiệu ứng nổi lên */
+        .btn-action { display: inline-block; background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 30px; font-weight: bold; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3); transition: 0.2s; font-size: 0.92rem; vertical-align: middle; margin: 4px 0; }
+        .btn-action:hover { transform: scale(1.03); }
     </style>
 </head>
 <body>
@@ -58,10 +56,9 @@
         <div class="card">
             <h2>📖 Cách dùng web này ra sao nhỉ?</h2>
             <ul class="steps">
-                <li><b>Bước 1:</b> Gửi email Google của bạn cho A để được cấp chiếc vé vào cửa.</li>
-                <li><b>Bước 2:</b> Bấm vào nút <b>"Mở Web Gửi Email Hàng Loạt"</b> ở phần bên dưới và đăng nhập bằng tài khoản của bạn.</li>
-                <li><b>Bước 3:</b> Điền các thông tin: <i>Email người nhận, Tiêu đề thư, Lời nhắn nhủ, Ngày và Giờ muốn gửi</i>. Thích gửi nhiều người thì cứ thêm dòng thoải mái.</li>
-                <li><b>Bước 4:</b> Bấm xác nhận và để A lo phần còn lại! Hệ thống sẽ thay bạn gửi thư đúng giờ hẹn ước.</li>
+                <li><b>Bước 1:</b> Truy cập trực tiếp bằng cách bấm vào nút <a href="https://script.google.com/macros/s/AKfycbwRQt6cPJ0QjTgied-F1moPLZpNRWbWsQB-Ef4pQyFt3bTn7g11MeuhBg_TRqAEdO29/exec" target="_blank" class="btn-action">🚀 Web Gửi Email Hàng Loạt</a>.</li>
+                <li><b>Bước 2:</b> Điền các thông tin cần thiết: <i>Email người nhận, Tiêu đề thư, Lời nhắn nhủ, Ngày và Giờ muốn gửi</i>. Thích gửi nhiều người thì cứ thêm dòng thoải mái.</li>
+                <li><b>Bước 3:</b> Bấm xác nhận và để A lo phần còn lại! Hệ thống sẽ thay bạn gửi thư đúng giờ hẹn ước.</li>
             </ul>
 
             <div class="note-box-warning">
@@ -87,15 +84,9 @@
         <!-- PHẦN 3: NHẮN NHỦ & LIÊN HỆ -->
         <div class="card">
             <h2>🧸 Đôi lời nhắn nhủ từ bản Beta</h2>
-            <p>Nếu bạn quan tâm tới phần mềm này và muốn dùng thử, có thể nhắn qua email cho mình nhé:</p>
-            <div class="btn-action-container">
-                <!-- Đã thay link mailto thành link mở trực tiếp trang soạn thư Web Gmail -->
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ngocanhntn1.work@gmail.com&su=Quan%20t%C3%A2m%20%C4%91%E1%BA%BFn%20ph%E1%BA%A7n%20m%E1%BB%81m%20Email%20T%E1%BB%B1%20%C4%90%E1%BB%99ng" target="_blank" class="btn-gmail">✉️ ngocanhntn1.work@gmail.com</a>
-                <a href="https://script.google.com/macros/s/AKfycbzCGlwqP9y2Y_JCEZmdMq8-rRhj4J2WhhUEcjMobYeVHSDTIfYOFfNCMdcdKWllSPom/exec" target="_blank" class="btn-app">🚀 Mở Web Gửi Email Hàng Loạt</a>
-            </div>
-            <p style="margin-top: 15px;">Hiện tại phiên bản này đang trong giai đoạn thử nghiệm. Rất hi vọng nhận được feedback từ mọi người để "A for M" cố gắng phát triển thành phiên bản tốt hơn:</p>
-            <div class="note-box-cyan">
-                <b>💌 Cấp quyền ghé thăm:</b> Nhớ <b>nhắn email Google của bạn</b> cho A để đưa vào danh sách dùng thử nha. Nếu chưa có tên, Google sẽ hiện cảnh báo bảo mật chặn lại đó ạ!
+            <p>Nếu bạn quan tâm tới phần mềm này và muốn dùng thử, hoặc muốn gửi feedback để "A for M" phát triển tốt hơn, hãy nhắn cho email này để cấp quyền sử dụng vì không có email sẽ bị chặn sử dụng nhé:</p>
+            <div style="margin-top: 15px;">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ngocanhntn1.work@gmail.com&su=Quan%20t%C3%A2m%20%C4%91%E1%BA%BFn%20ph%E1%BA%A7n%20m%E1%BB%81m%20Email%20T%E1%BB%B1%20%C4%90%E1%BB%99ng" target="_blank" class="btn-action">✉️ ngocanhntn1.work@gmail.com</a>
             </div>
         </div>
     </div>
