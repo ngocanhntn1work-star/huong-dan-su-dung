@@ -37,8 +37,10 @@
         .steps li { margin-bottom: 12px; font-size: 0.98rem; color: #475569; }
         .steps li b { color: #0284c7; }
 
-        .btn-gmail { display: inline-block; background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 30px; font-weight: bold; margin-top: 10px; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3); transition: 0.2s; font-size: 0.92rem; }
-        .btn-gmail:hover { transform: scale(1.03); }
+        .btn-action-container { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 15px; }
+        .btn-gmail { display: inline-block; background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 30px; font-weight: bold; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3); transition: 0.2s; font-size: 0.92rem; }
+        .btn-app { display: inline-block; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #fff; text-decoration: none; padding: 10px 22px; border-radius: 30px; font-weight: bold; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3); transition: 0.2s; font-size: 0.92rem; }
+        .btn-gmail:hover, .btn-app:hover { transform: scale(1.03); }
     </style>
 </head>
 <body>
@@ -52,18 +54,24 @@
     </header>
 
     <div class="container">
+        <!-- PHẦN 1: HƯỚNG DẪN SỬ DỤNG -->
         <div class="card">
-            <h2>🧸 Đôi lời nhắn nhủ từ bản Beta</h2>
-            <p>Nếu bạn quan tâm tới phần mềm này và muốn dùng thử, có thể nhắn qua email cho mình nhé:</p>
-            <div style="margin-bottom: 15px;">
-                <a href="mailto:ngocanhntn1.work@gmail.com?subject=Quan%20t%C3%A2m%20%C4%91%E1%BA%BFn%20ph%E1%BA%A7n%20m%E1%BB%81m%20Email%20T%E1%BB%B1%20%C4%90%E1%BB%99ng" class="btn-gmail">✉️ ngocanhntn1.work@gmail.com</a>
-            </div>
-            <p>Hiện tại phiên bản này đang trong giai đoạn thử nghiệm. Để "A for M" cố gắng phát triển thành phiên bản tốt hơn:</p>
-            <div class="note-box-cyan">
-                <b>💌 Cấp quyền ghé thăm:</b> Nhớ <b>nhắn email Google của bạn</b> cho mình để đưa vào danh sách dùng thử nha. Nếu chưa có tên, Google sẽ hiện cảnh báo bảo mật chặn lại đó ạ!
+            <h2>📖 Cách dùng web này ra sao nhỉ?</h2>
+            <ul class="steps">
+                <li><b>Bước 1:</b> Gửi email Google của bạn cho A để được cấp chiếc vé vào cửa.</li>
+                <li><b>Bước 2:</b> Bấm vào nút <b>"Mở Web Gửi Email Hàng Loạt"</b> ở phần bên dưới và đăng nhập bằng tài khoản của bạn.</li>
+                <li><b>Bước 3:</b> Điền các thông tin: <i>Email người nhận, Tiêu đề thư, Lời nhắn nhủ, Ngày và Giờ muốn gửi</i>. Thích gửi nhiều người thì cứ thêm dòng thoải mái.</li>
+                <li><b>Bước 4:</b> Bấm xác nhận và để A lo phần còn lại! Hệ thống sẽ thay bạn gửi thư đúng giờ hẹn ước.</li>
+            </ul>
+
+            <div class="note-box-warning">
+                ⚠️ <b>Lưu ý nhỏ khi đăng nhập lần đầu:</b> Vì ứng dụng đang ở chế độ thử nghiệm nên vẫn chưa được Google cấp quyền :'((((. Thông cảm cho cái này nhá hơi phiền xíu, nhma chỉ cần làm động tác này 1 lần thôi:
+                <br>👉 Bấm vào chữ <b>"Advanced" (Nâng cao)</b> ở góc trái -> Chọn tiếp dòng <b>"Go to Email tự động - hàng loạt (unsafe)"</b>. 
+                <br>👉 Ở bảng cấp quyền hiện ra, bạn nhớ <b>chỉ tích vào mục cho phép gửi email ở cuối trang thôi nhé, không nên cấp nhiều quyền quá đâu nhé!</b> rồi mới bấm nút <b>Allow (Cho phép)</b> nha!
             </div>
         </div>
 
+        <!-- PHẦN 2: BẢO MẬT VÀ LƯU TRỮ -->
         <div class="card">
             <h2>🛡️ Chuyện bảo mật và lưu trữ thông tin</h2>
             <p>Mọi thông tin và dữ liệu của bạn đều được giữ gìn cẩn thận:</p>
@@ -76,18 +84,18 @@
             </div>
         </div>
 
+        <!-- PHẦN 3: NHẮN NHỦ & LIÊN HỆ -->
         <div class="card">
-            <h2>📖 Cách dùng trạm nhỏ này ra sao nhỉ?</h2>
-            <ul class="steps">
-                <li><b>Bước 1:</b> Gửi email Google của bạn cho A để được cấp chiếc vé vào cửa.</li>
-                <li><b>Bước 2:</b> Mở trang ứng dụng gửi thư và đăng nhập bằng tài khoản của bạn.</li>
-                <li><b>Bước 3:</b> Điền các thông tin: <i>Email người nhận, Tiêu đề thư, Lời nhắn nhủ, Ngày và Giờ muốn gửi</i>. Thích gửi nhiều người thì cứ thêm dòng thoải mái.</li>
-                <li><b>Bước 4:</b> Bấm xác nhận và để A lo phần còn lại! Hệ thống sẽ thay bạn gửi thư đúng giờ hẹn ước.</li>
-            </ul>
-
-            <div class="note-box-warning">
-                ⚠️ <b>Lưu ý nhỏ khi đăng nhập lần đầu:</b> Vì ứng dụng đang ở chế độ thử nghiệm nên khi đăng nhập lần đầu tiên, Google có thể hiện màn hình cảnh báo vàng chữ đỏ <b>(Unverified)</b>. Bạn đừng hoảng hốt nha, chỉ cần làm theo mẹo sau:
-                <br>👉 Bấm vào chữ <b>"Advanced" (Nâng cao)</b> ở góc trái -> Chọn tiếp dòng <b>"Go to Email tự động - hàng loạt (unsafe)"</b> -> Sau đó bấm <b>Allow (Cho phép)</b> là xong xuôi ạ! (Thao tác này chỉ cần làm đúng 1 lần duy nhất thôi nha).
+            <h2>🧸 Đôi lời nhắn nhủ từ bản Beta</h2>
+            <p>Nếu bạn quan tâm tới phần mềm này và muốn dùng thử, có thể nhắn qua email cho mình nhé:</p>
+            <div class="btn-action-container">
+                <!-- Đã thay link mailto thành link mở trực tiếp trang soạn thư Web Gmail -->
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ngocanhntn1.work@gmail.com&su=Quan%20t%C3%A2m%20%C4%91%E1%BA%BFn%20ph%E1%BA%A7n%20m%E1%BB%81m%20Email%20T%E1%BB%B1%20%C4%90%E1%BB%99ng" target="_blank" class="btn-gmail">✉️ ngocanhntn1.work@gmail.com</a>
+                <a href="https://script.google.com/macros/s/AKfycbzCGlwqP9y2Y_JCEZmdMq8-rRhj4J2WhhUEcjMobYeVHSDTIfYOFfNCMdcdKWllSPom/exec" target="_blank" class="btn-app">🚀 Mở Web Gửi Email Hàng Loạt</a>
+            </div>
+            <p style="margin-top: 15px;">Hiện tại phiên bản này đang trong giai đoạn thử nghiệm. Rất hi vọng nhận được feedback từ mọi người để "A for M" cố gắng phát triển thành phiên bản tốt hơn:</p>
+            <div class="note-box-cyan">
+                <b>💌 Cấp quyền ghé thăm:</b> Nhớ <b>nhắn email Google của bạn</b> cho A để đưa vào danh sách dùng thử nha. Nếu chưa có tên, Google sẽ hiện cảnh báo bảo mật chặn lại đó ạ!
             </div>
         </div>
     </div>
