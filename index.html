@@ -22,7 +22,7 @@
 
         header p { font-size: 1.05rem; color: #cbd5e1; max-width: 750px; margin: 0 auto; font-weight: 400; }
 
-        .container { max-width: 900px; margin: 35px auto; padding: 0 20px; }
+        .container { max-width: 900px; margin: 35px auto; padding: 0 20px 40px 20px; }
         
         .card { background: #ffffff; border-radius: 20px; padding: 30px; margin-bottom: 25px; box-shadow: 0 8px 25px rgba(0,0,0,0.05); border: 2px solid #e2e8f0; transition: transform 0.3s ease; }
         .card:hover { transform: translateY(-3px); }
@@ -35,77 +35,9 @@
         .steps { padding-left: 20px; margin-top: 15px; }
         .steps li { margin-bottom: 12px; font-size: 0.98rem; color: #475569; }
         .steps li b { color: #0284c7; }
-
-        .btn-container { text-align: center; margin: 40px 0; }
-        .btn-primary { background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%); color: white; border: none; padding: 15px 35px; font-size: 1.1rem; font-weight: bold; border-radius: 50px; cursor: pointer; box-shadow: 0 6px 20px rgba(14, 165, 233, 0.4); transition: 0.3s; }
-        .btn-primary:hover { transform: scale(1.05); box-shadow: 0 8px 25px rgba(14, 165, 233, 0.6); }
         
         .btn-tool { display: inline-block; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: #fff; text-decoration: none; padding: 12px 28px; border-radius: 30px; font-weight: bold; margin-top: 12px; box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3); transition: 0.2s; }
         .btn-tool:hover { transform: scale(1.03); }
-
-        /* --- MODAL KHUNG CHAT KIỂU ZALO/MESSENGER --- */
-        #feedbackModal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(8px); z-index: 9999; }
-        
-        .chat-box-container {
-            position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-            background: #f8fafc; width: 90%; max-width: 500px; height: 82vh; max-height: 620px;
-            border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.4);
-            display: flex; flex-direction: column; overflow: hidden; border: 2px solid #bae6fd;
-        }
-
-        .chat-header {
-            background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
-            color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center;
-        }
-        .chat-header h3 { font-size: 1.1rem; }
-        .chat-close-btn { background: rgba(255,255,255,0.2); border: none; color: white; width: 32px; height: 32px; border-radius: 50%; font-size: 16px; font-weight: bold; cursor: pointer; transition: 0.2s; }
-        .chat-close-btn:hover { background: rgba(255,255,255,0.4); }
-
-        /* Khu vực hiển thị tin nhắn trượt lên */
-        .chat-messages {
-            flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; background: #ffffff;
-        }
-
-        .message-row { display: flex; width: 100%; margin-bottom: 4px; }
-        .message-row.sent { justify-content: flex-end; }       
-        .message-row.received { justify-content: flex-start; } 
-
-        .message-bubble {
-            max-width: 75%; padding: 10px 14px; border-radius: 14px; font-size: 0.92rem; word-wrap: break-word; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-        }
-        .message-row.sent .message-bubble {
-            background: #0284c7; color: white; border-bottom-right-radius: 3px;
-        }
-        .message-row.received .message-bubble {
-            background: #f1f5f9; color: #1e293b; border: 1px solid #e2e8f0; border-bottom-left-radius: 3px;
-        }
-        .message-bubble strong { display: block; font-size: 0.75rem; margin-bottom: 2px; opacity: 0.85; }
-
-        /* Khung hiển thị Link Google Sheet (ẩn mặc định, chỉ hiện khi >= 3 feedback) */
-        #sheetLinkBox {
-            display: none; background: #f0fdf4; border-top: 1px solid #bbf7d0; padding: 10px 15px; text-align: center;
-        }
-        #sheetLinkBox a {
-            color: #15803d; font-weight: bold; font-size: 0.9rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
-        }
-        #sheetLinkBox a:hover { text-decoration: underline; }
-
-        /* Vùng nhập nội dung */
-        .chat-input-area {
-            padding: 12px 15px; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; flex-direction: column; gap: 8px;
-        }
-        .chat-input-area input {
-            padding: 9px 12px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 13px; outline: none; background: white;
-        }
-        .chat-input-area textarea {
-            padding: 9px 12px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 13px; outline: none; background: white; resize: none; height: 50px;
-        }
-        .chat-input-area input:focus, .chat-input-area textarea:focus { border-color: #0284c7; }
-        
-        .chat-bottom-row { display: flex; justify-content: space-between; align-items: center; }
-        .chat-status { font-size: 12px; font-weight: bold; color: #0284c7; }
-        .btn-send-chat { background: #0284c7; color: white; border: none; padding: 8px 20px; border-radius: 15px; font-weight: bold; cursor: pointer; transition: 0.2s; }
-        .btn-send-chat:hover { background: #0369a1; }
     </style>
 </head>
 <body>
@@ -151,142 +83,7 @@
                 <li><b>Bước 4:</b> Bấm xác nhận và để A lo phần còn lại! Hệ thống sẽ thay bạn gửi thư đúng giờ hẹn ước.</li>
             </ul>
         </div>
-
-        <div class="btn-container">
-            <button class="btn-primary" onclick="moKhongGianFeedback()">💬 Trò Chuyện & Góp Ý 💌</button>
-        </div>
     </div>
 
-    <!-- KHUNG CHAT GIAO DIỆN ZALO/MESSENGER -->
-    <div id="feedbackModal">
-        <div class="chat-box-container">
-            <div class="chat-header">
-                <h3>Trò chuyện cùng A for M 🫧</h3>
-                <button class="chat-close-btn" onclick="dongKhongGianFeedback()">×</button>
-            </div>
-            
-            <!-- Danh sách tin nhắn -->
-            <div class="chat-messages" id="chatMessageList"></div>
-
-            <!-- Khu vực hiện Link Google Sheet (Điều kiện: >= 3 feedback) -->
-            <div id="sheetLinkBox">
-                <a id="sheetAnchorTag" href="#" target="_blank">📊 Xem Bảng Góp Ý (Google Sheet) ✨</a>
-            </div>
-            
-            <!-- Khu vực nhập nội dung -->
-            <div class="chat-input-area">
-                <input type="text" id="fbName" placeholder="Tên của bạn...">
-                <textarea id="fbContent" placeholder="Nhập lời nhắn gửi đến A for M..."></textarea>
-                <div class="chat-bottom-row">
-                    <span class="chat-status" id="fbStatus"></span>
-                    <button class="btn-send-chat" onclick="guiFeedback()">Gửi Tin Nhắn ✈️</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-<script>
-    function moKhongGianFeedback() {
-        document.getElementById('feedbackModal').style.display = 'block';
-        taiVaHienThiLichSuChat();
-    }
-
-    function dongKhongGianFeedback() {
-        document.getElementById('feedbackModal').style.display = 'none';
-    }
-
-    function guiFeedback() {
-        var name = document.getElementById('fbName').value.trim();
-        var content = document.getElementById('fbContent').value.trim();
-        var statusSpan = document.getElementById('fbStatus');
-
-        if (!content) {
-            alert("Bạn ơi, hãy viết vài dòng nhắn nhủ trước khi gửi nha! 🌸");
-            return;
-        }
-
-        statusSpan.style.color = "#0284c7";
-        statusSpan.innerText = "Đang gửi...";
-
-        // 1. Hiển thị ngay tin nhắn của bạn lên khung chat bên phải (sent)
-        themTinNhanVaoKhung(name || "Người đẹp", content, "sent");
-        document.getElementById('fbContent').value = '';
-
-        // 2. Hiển thị lời cảm ơn bên trái (received) sau 300ms
-        setTimeout(function() {
-            themTinNhanVaoKhung("A for M", "Cảm ơn người đẹp nha, chúc người đẹp ngày tốt lành! 💖", "received");
-            statusSpan.innerText = "Gửi thành công! ✨";
-            statusSpan.style.color = "#10b981";
-        }, 300);
-
-        // 3. Tiến hành gọi ngầm Apps Script để lưu dữ liệu vào Google Sheet
-        google.script.run
-            .withSuccessHandler(function(res) {
-                console.log("Đã lưu thành công vào Sheet:", res);
-            })
-            .withFailureHandler(function(err) {
-                console.log("Lỗi lưu dữ liệu: ", err);
-            })
-            .luuFeedbackMoi(name, content);
-    }
-
-    // Hàm tạo dòng tin nhắn trong khung chat
-    function themTinNhanVaoKhung(sender, text, type) {
-        var listArea = document.getElementById('chatMessageList');
-        
-        var row = document.createElement('div');
-        row.className = 'message-row ' + type; // 'sent' (phải) hoặc 'received' (trái)
-        
-        var bubble = document.createElement('div');
-        bubble.className = 'message-bubble';
-        bubble.innerHTML = `<strong>✨ ${escapeHtml(sender)}</strong> ${escapeHtml(text)}`;
-        
-        row.appendChild(bubble);
-        listArea.appendChild(row);
-        
-        // Tự động cuộn xuống tin nhắn mới nhất
-        listArea.scrollTop = listArea.scrollHeight;
-    }
-
-    // Tải danh sách feedback từ Google Sheet và hiển thị lại lịch sử
-    function taiVaHienThiLichSuChat() {
-        google.script.run
-            .withSuccessHandler(function(result) {
-                var list = Array.isArray(result) ? result : (result && result.list ? result.list : []);
-                var sheetUrl = (result && result.sheetUrl) ? result.sheetUrl : "";
-
-                var listArea = document.getElementById('chatMessageList');
-                listArea.innerHTML = ''; // Làm sạch trước khi load lại
-                
-                // Tin nhắn chào mở đầu mặc định của hệ thống
-                themTinNhanVaoKhung("A for M", "Chào người đẹp! Bạn muốn gửi gắm lời nhắn gì đến trạm không nào? 💌", "received");
-
-                if (list && list.length > 0) {
-                    list.forEach(function(item) {
-                        // Hiển thị các feedback đã lưu từ Sheet dưới dạng tin nhắn của khách (sent) bên phải
-                        // Hoặc bạn muốn hiển thị bên trái (received) đều được, ở đây dùng kiểu sent để thể hiện đó là lời nhắn của mọi người
-                        themTinNhanVaoKhung(item.ten || "Ẩn danh", item.noiDung, "sent");
-                    });
-                }
-
-                // Kiểm tra điều kiện: Nếu số lượng feedback từ 3 trở lên VÀ có link Google Sheet
-                var sheetBox = document.getElementById('sheetLinkBox');
-                var sheetAnchor = document.getElementById('sheetAnchorTag');
-
-                if (list.length >= 3 && sheetUrl) {
-                    sheetAnchor.href = sheetUrl;
-                    sheetBox.style.display = 'block'; 
-                } else {
-                    sheetBox.style.display = 'none';  
-                }
-            })
-            .layDanhSachFeedback();
-    }
-
-    function escapeHtml(text) {
-        if (!text) return '';
-        return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-    }
-</script>
 </body>
 </html>
